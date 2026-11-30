@@ -602,38 +602,18 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
 }
 .work-layer-link:focus-visible { outline: 3px solid #fff; outline-offset: 6px; }
 
-/* Liquid glass pill: title, in the card's top-right corner */
-.work-pill {
+/* Project title: plain text just above the card's top-left corner */
+.work-title {
   position: absolute;
-  top: 26px;
-  right: 26px;
+  bottom: calc(100% + 14px);
+  left: 4px;
+  max-width: calc(100% - 8px);
+  margin: 0;
   z-index: 9;
   pointer-events: none;
-  display: inline-flex;
-  align-items: center;
-  max-width: calc(100% - 52px);
-  padding: 11px 20px;
-  border-radius: 999px;
   color: #ffffff;
-  background: linear-gradient(135deg, rgba(255, 255, 255, 0.28) 0%, rgba(255, 255, 255, 0.08) 45%, rgba(255, 255, 255, 0.14) 100%);
-  backdrop-filter: blur(18px) saturate(180%);
-  -webkit-backdrop-filter: blur(18px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  /* Raised above the video: soft shadow underneath (moved with the tilt by js/work-layers.js) */
-  --pill-shadow: 0 4px 12px rgba(0, 0, 0, 0.14);
-  box-shadow:
-    inset 0 1px 1px rgba(255, 255, 255, 0.55),
-    inset 0 -1px 2px rgba(255, 255, 255, 0.12),
-    var(--pill-shadow);
-  transform-origin: 100% 0;
-  will-change: transform;
-  transition: background 0.35s ease;
-}
-.work-layer.is-hovered .work-pill { background: linear-gradient(135deg, rgba(255, 255, 255, 0.38) 0%, rgba(255, 255, 255, 0.14) 45%, rgba(255, 255, 255, 0.2) 100%); }
-
-.work-pill-title {
   font-family: var(--font-text);
-  font-size: clamp(0.95rem, 1.4vw, 1.2rem);
+  font-size: clamp(1rem, 1.5vw, 1.35rem);
   font-weight: 400;
   line-height: 1.2;
   letter-spacing: var(--tracking-title);
@@ -678,7 +658,7 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
   .work-layer {
     --blend: 120px;          /* layers are short here (one card tall) */
     min-height: 0;
-    padding: 9px 14px;
+    padding: 38px 14px 9px; /* room for the title above each card */
   }
   .work-ambient { filter: blur(36px) saturate(1.35) brightness(0.55); }
   .work-card { --card-w: 100%; perspective: none; }
@@ -687,16 +667,14 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
   .work-layer-link { border-radius: 18px; }
   .work-layer .plane-media img,
   .work-layer.is-hovered .plane-media img { transform: none; }
-  .work-pill {
-    top: 13px;
-    right: 13px;
-    max-width: calc(100% - 26px);
-    padding: 6px 12px;
+  .work-title {
+    bottom: calc(100% + 8px);
+    left: 2px;
+    font-size: 0.9rem;
   }
-  .work-pill-title { font-size: 0.8rem; }
 }
 
-/* Back-to-top button (bottom right) — same liquid glass as the pills */
+/* Back-to-top button (bottom right) — liquid glass */
 .back-to-top {
   position: fixed;
   bottom: clamp(18px, 3vw, 36px);
@@ -794,7 +772,7 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
 @media (max-width: 760px) {
   .work-layer:has(+ .strata-layer:not(.work-layer)) { min-height: 0; padding-bottom: 48px; }
   /* first film: a little more room below the "Let's make cool things" layer */
-  .work-anchor + .work-layer { padding-top: 40px; }
+  .work-anchor + .work-layer { padding-top: 70px; }
 }
 
 
