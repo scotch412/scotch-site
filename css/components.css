@@ -110,6 +110,10 @@
   z-index: 2;
 }
 
+/* First two home layers (reel headline + portrait): bold */
+#layer-0 .statement-text,
+#layer-portrait .statement-text { font-weight: 700; }
+
 /* Optional emphasised last word: own line, larger (hub: "Big last word") */
 .statement-big {
   display: block;
