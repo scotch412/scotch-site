@@ -85,7 +85,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
   // Work layers: fade out before opening a project page
-  document.querySelectorAll('.work-layer-link').forEach(link => {
+  document.querySelectorAll('.work-layer-link, .work-title a').forEach(link => {
     link.addEventListener('click', (e) => {
       if (e.metaKey || e.ctrlKey || e.shiftKey) return; // allow open-in-new-tab
       e.preventDefault();

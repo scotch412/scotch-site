@@ -622,6 +622,17 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
   overflow: hidden;
   text-overflow: ellipsis;
 }
+/* The title links to the project page, same as the card */
+.work-title a {
+  pointer-events: auto;
+  color: inherit;
+  text-decoration: none;
+  transition: opacity 0.25s ease;
+}
+@media (hover: hover) {
+  .work-title a:hover { opacity: 0.7; }
+}
+.work-title a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; border-radius: 4px; }
 
 /* Hover preview (js/work-layers.js): film plays over the thumbnail */
 .work-preview {
