@@ -31,6 +31,7 @@ html.contact-lock { overflow: hidden; }
   border-radius: 28px;
   color: #fff;
   font-family: var(--font-text);
+  font-weight: var(--text-weight);
   background: linear-gradient(135deg, rgba(255, 255, 255, 0.22) 0%, rgba(255, 255, 255, 0.06) 45%, rgba(255, 255, 255, 0.12) 100%);
   backdrop-filter: blur(24px) saturate(180%);
   -webkit-backdrop-filter: blur(24px) saturate(180%);
@@ -81,7 +82,7 @@ html.contact-lock { overflow: hidden; }
   text-transform: none; /* sentence case, as typed */
   line-height: 1.15;
   font-size: 1.6rem;
-  font-weight: 500;
+  font-weight: var(--text-weight);
   letter-spacing: var(--tracking-title);
 }
 .contact-form { display: flex; flex-direction: column; gap: 12px; }

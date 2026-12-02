@@ -98,6 +98,7 @@
   --font-logo: 'Zalando Sans Expanded', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* logo + project headings */
   --logo-weight: 800;
   --font-text: 'Zalando Sans Expanded', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* main text font */
+  --text-weight: 600; /* semibold, for all main text */
   --title-tracking: var(--tracking-title); /* legacy alias */
   --font-serif: var(--font-title);
   --font-tech: 'Jersey 25', monospace, sans-serif;

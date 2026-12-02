@@ -614,7 +614,7 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
   color: #ffffff;
   font-family: var(--font-text);
   font-size: clamp(1rem, 1.5vw, 1.35rem);
-  font-weight: 400;
+  font-weight: var(--text-weight);
   line-height: 1.2;
   letter-spacing: var(--tracking-title);
   text-transform: none; /* sentence case: shows exactly as typed */
@@ -726,6 +726,7 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
   top: 0.7em;
   right: 0.15em;
   font-family: var(--font-text);
+  font-weight: var(--text-weight);
   font-size: clamp(1.6rem, 3vw, 2.6rem);
   line-height: 1;
   color: #ffffff;
@@ -737,6 +738,7 @@ body.depth-mode-active .tv-stage-layer .tv-frame-overlay {
   z-index: var(--z-fg);
   margin: 0;
   font-family: var(--font-text);
+  font-weight: var(--text-weight);
   font-size: 0.9rem;
   letter-spacing: var(--tracking-label);
   color: #ffffff;
