@@ -2,7 +2,7 @@
    STRATA — Base Design System & Core Tokens
    ========================================================================== */
 
-/* Stack Sans Headline (OFL, variable weight 200–700) — home layer titles, pills, small text; project-page body copy */
+/* Stack Sans Headline (OFL) — no longer used (site text switched to Zalando Sans Expanded) */
 @font-face {
   font-family: 'Stack Sans Headline';
   src: url('../assets/fonts/StackSansHeadline/StackSansHeadline-VariableFont_wght.ttf') format('truetype');
@@ -11,7 +11,7 @@
   font-display: swap;
 }
 
-/* Zalando Sans Expanded (OFL, variable weight 200–900) — SCOTCH logo + project page headings */
+/* Zalando Sans Expanded (OFL, variable weight 200–900) — SCOTCH logo and all site text */
 @font-face {
   font-family: 'Zalando Sans Expanded';
   src: url('../assets/fonts/ZalandoSansExpanded/ZalandoSansExpanded-VariableFont_wght.ttf') format('truetype');
@@ -97,7 +97,7 @@
   --tracking-logo: 0.04em;    /* SCOTCH wordmark only */
   --font-logo: 'Zalando Sans Expanded', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* logo + project headings */
   --logo-weight: 800;
-  --font-text: 'Stack Sans Headline', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* main text font */
+  --font-text: 'Zalando Sans Expanded', 'Helvetica Neue', Helvetica, Arial, sans-serif; /* main text font */
   --title-tracking: var(--tracking-title); /* legacy alias */
   --font-serif: var(--font-title);
   --font-tech: 'Jersey 25', monospace, sans-serif;
